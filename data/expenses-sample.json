@@ -1,0 +1,357 @@
+{
+    "settings": {
+        "currency_code": "USD",
+        "currency_symbol": "$"
+    },
+    "categories": [
+        "Food",
+        "Transport",
+        "Housing",
+        "Utilities",
+        "Health",
+        "Entertainment",
+        "Shopping",
+        "Education",
+        "Other"
+    ],
+    "budgets": {
+        "Food": "300.000",
+        "Transport": "80.000",
+        "Housing": "1000.000",
+        "Utilities": "150.000",
+        "Entertainment": "60.000",
+        "Shopping": "200.000"
+    },
+    "next_expense_id": 48,
+    "expenses": [
+        {
+            "id": 1,
+            "date": "01-01-2021",
+            "category": "Housing",
+            "description": "Rent for January",
+            "amount": "950.000"
+        },
+        {
+            "id": 2,
+            "date": "03-01-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "64.320"
+        },
+        {
+            "id": 3,
+            "date": "05-01-2021",
+            "category": "Utilities",
+            "description": "Electricity bill",
+            "amount": "82.450"
+        },
+        {
+            "id": 4,
+            "date": "07-01-2021",
+            "category": "Transport",
+            "description": "Monthly bus pass",
+            "amount": "45.000"
+        },
+        {
+            "id": 5,
+            "date": "10-01-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "58.910"
+        },
+        {
+            "id": 6,
+            "date": "12-01-2021",
+            "category": "Health",
+            "description": "Cold medicine",
+            "amount": "25.000"
+        },
+        {
+            "id": 7,
+            "date": "15-01-2021",
+            "category": "Entertainment",
+            "description": "Streaming subscription",
+            "amount": "15.990"
+        },
+        {
+            "id": 8,
+            "date": "17-01-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "61.780"
+        },
+        {
+            "id": 9,
+            "date": "20-01-2021",
+            "category": "Utilities",
+            "description": "Internet service",
+            "amount": "39.990"
+        },
+        {
+            "id": 10,
+            "date": "22-01-2021",
+            "category": "Shopping",
+            "description": "Winter boots",
+            "amount": "89.500"
+        },
+        {
+            "id": 11,
+            "date": "24-01-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "57.040"
+        },
+        {
+            "id": 12,
+            "date": "28-01-2021",
+            "category": "Education",
+            "description": "Online course in programming",
+            "amount": "120.000"
+        },
+        {
+            "id": 13,
+            "date": "01-02-2021",
+            "category": "Housing",
+            "description": "Rent for February",
+            "amount": "950.000"
+        },
+        {
+            "id": 14,
+            "date": "04-02-2021",
+            "category": "Utilities",
+            "description": "Electricity bill",
+            "amount": "91.200"
+        },
+        {
+            "id": 15,
+            "date": "06-02-2021",
+            "category": "Transport",
+            "description": "Monthly bus pass",
+            "amount": "45.000"
+        },
+        {
+            "id": 16,
+            "date": "07-02-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "66.150"
+        },
+        {
+            "id": 17,
+            "date": "13-02-2021",
+            "category": "Entertainment",
+            "description": "Concert tickets",
+            "amount": "42.000"
+        },
+        {
+            "id": 18,
+            "date": "14-02-2021",
+            "category": "Food",
+            "description": "Dinner out",
+            "amount": "78.600"
+        },
+        {
+            "id": 19,
+            "date": "15-02-2021",
+            "category": "Entertainment",
+            "description": "Streaming subscription",
+            "amount": "15.990"
+        },
+        {
+            "id": 20,
+            "date": "19-02-2021",
+            "category": "Utilities",
+            "description": "Internet service",
+            "amount": "39.990"
+        },
+        {
+            "id": 21,
+            "date": "21-02-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "59.430"
+        },
+        {
+            "id": 22,
+            "date": "26-02-2021",
+            "category": "Health",
+            "description": "Dentist check-up",
+            "amount": "60.000"
+        },
+        {
+            "id": 23,
+            "date": "01-03-2021",
+            "category": "Housing",
+            "description": "Rent for March",
+            "amount": "950.000"
+        },
+        {
+            "id": 24,
+            "date": "04-03-2021",
+            "category": "Utilities",
+            "description": "Electricity bill",
+            "amount": "76.880"
+        },
+        {
+            "id": 25,
+            "date": "05-03-2021",
+            "category": "Transport",
+            "description": "Monthly bus pass",
+            "amount": "45.000"
+        },
+        {
+            "id": 26,
+            "date": "07-03-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "63.270"
+        },
+        {
+            "id": 27,
+            "date": "12-03-2021",
+            "category": "Shopping",
+            "description": "Kitchen knife set",
+            "amount": "34.990"
+        },
+        {
+            "id": 28,
+            "date": "14-03-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "60.120"
+        },
+        {
+            "id": 29,
+            "date": "15-03-2021",
+            "category": "Entertainment",
+            "description": "Streaming subscription",
+            "amount": "15.990"
+        },
+        {
+            "id": 30,
+            "date": "18-03-2021",
+            "category": "Transport",
+            "description": "Taxi to the airport",
+            "amount": "28.400"
+        },
+        {
+            "id": 31,
+            "date": "19-03-2021",
+            "category": "Utilities",
+            "description": "Internet service",
+            "amount": "39.990"
+        },
+        {
+            "id": 32,
+            "date": "21-03-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "70.850"
+        },
+        {
+            "id": 33,
+            "date": "27-03-2021",
+            "category": "Other",
+            "description": "Birthday gift for a friend",
+            "amount": "30.000"
+        },
+        {
+            "id": 34,
+            "date": "28-03-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "55.640"
+        },
+        {
+            "id": 35,
+            "date": "01-04-2021",
+            "category": "Housing",
+            "description": "Rent for April",
+            "amount": "950.000"
+        },
+        {
+            "id": 36,
+            "date": "03-04-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "62.480"
+        },
+        {
+            "id": 37,
+            "date": "05-04-2021",
+            "category": "Utilities",
+            "description": "Electricity bill",
+            "amount": "68.300"
+        },
+        {
+            "id": 38,
+            "date": "06-04-2021",
+            "category": "Transport",
+            "description": "Monthly bus pass",
+            "amount": "45.000"
+        },
+        {
+            "id": 39,
+            "date": "10-04-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "71.950"
+        },
+        {
+            "id": 40,
+            "date": "12-04-2021",
+            "category": "Shopping",
+            "description": "Wireless headphones",
+            "amount": "149.990"
+        },
+        {
+            "id": 41,
+            "date": "15-04-2021",
+            "category": "Entertainment",
+            "description": "Streaming subscription",
+            "amount": "15.990"
+        },
+        {
+            "id": 42,
+            "date": "17-04-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "58.760"
+        },
+        {
+            "id": 43,
+            "date": "19-04-2021",
+            "category": "Utilities",
+            "description": "Internet service",
+            "amount": "39.990"
+        },
+        {
+            "id": 44,
+            "date": "20-04-2021",
+            "category": "Health",
+            "description": "Vitamins",
+            "amount": "18.750"
+        },
+        {
+            "id": 45,
+            "date": "23-04-2021",
+            "category": "Shopping",
+            "description": "Running shoes",
+            "amount": "64.990"
+        },
+        {
+            "id": 46,
+            "date": "24-04-2021",
+            "category": "Food",
+            "description": "Weekly groceries",
+            "amount": "66.330"
+        },
+        {
+            "id": 47,
+            "date": "25-04-2021",
+            "category": "Entertainment",
+            "description": "Cinema ticket",
+            "amount": "12.500"
+        }
+    ]
+}

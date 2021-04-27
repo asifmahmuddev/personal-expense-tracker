@@ -1,0 +1,8 @@
+# Defines Git attributes applied to repository paths.
+
+# ----- Line endings -----
+* text=auto eol=lf
+
+# ----- Diff drivers -----
+*.py                diff=python
+*.md                diff=markdown
